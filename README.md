@@ -61,7 +61,7 @@ A GitHub Action that copies container images between registries. Supports GCP Ar
     target_registry: azure
     target_azure_client_id: ${{ vars.AZURE_CLIENT_ID }}
     target_azure_tenant_id: ${{ vars.AZURE_TENANT_ID }}
-    target_azure_subscription_id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+    target_azure_subscription_id: ${{ vars.AZURE_SUBSCRIPTION_ID_NODALS_AI_PROD }}
     target_azure_registry_name: myregistry
     container_image: namespace/image:tag
 ```
