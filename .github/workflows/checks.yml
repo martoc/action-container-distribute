@@ -4,14 +4,16 @@ name: Action checks
 on:
   push:
     branches:
-    - main
+      - main
   pull_request:
     branches:
-    - main
+      - main
 
 jobs:
   release:
     permissions:
       contents: write
-    uses: martoc/workflow-github-actions/.github/workflows/action.yml@v1
+    # v1 of martoc/workflow-github-actions has no action.yml: publish.yml replaced it, and runs
+    # `make init` and `make validate` (the Makefile) before it tags.
+    uses: martoc/workflow-github-actions/.github/workflows/publish.yml@v1
     secrets: inherit
